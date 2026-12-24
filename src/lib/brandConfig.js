@@ -16,7 +16,7 @@ export const BRAND_CONFIG = {
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '917747897252',
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'madiyamadiya97800@gmail.com',
   youtubeName: 'जाकिर ज़िक्र ऑफिशियल',
-  youtubeUrl: 'https://www.youtube.com/', // बाद में अपने चैनल का असली लिंक यहाँ डालें
+  youtubeUrl: 'https://www.youtube.com/@jakirshekhYT',
   instagramName: 'जाकिर खंडवा',
   instagramUrl: 'https://www.instagram.com/jakirkhandwa?avpt=MXEyZDUxbGhkNDFpag==',
   upiId: '7747897252@upi', // डेमो UPI ID — बाद में अपनी असली UPI ID डालें
