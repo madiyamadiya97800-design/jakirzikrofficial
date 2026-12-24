@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+build/
+.env
+.env.local
+.env*.local
+npm-debug.log*
+.DS_Store
+*.log
+# Raw source images (website uses optimized copies in public/images/)
+jakir image/
+jakir image.jpeg
+

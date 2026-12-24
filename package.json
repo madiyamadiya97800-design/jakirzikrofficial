@@ -1,0 +1,24 @@
+{
+  "name": "zakirzikarofficial",
+  "version": "1.0.0",
+  "private": true,
+  "description": "शेख जाकिर | जाकिर जीकर ऑफिशियल — यूट्यूब क्रिएटर, स्क्रिप्ट राइटर, थंबनेल डिज़ाइनर और वेबसाइट डेवलपर पोर्टफोलियो वेबसाइट",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  }
+}
